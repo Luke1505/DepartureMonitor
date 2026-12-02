@@ -1,0 +1,25 @@
+{
+  "$schema": "https://megaluke.de/portfolio.schema.json",
+  "title": "DepartureMonitor",
+  "tagline": "Standalone public transit departure monitor moving to Kode.dot with on-device management.",
+  "description": "Portable transit display firmware moving to Kode.dot with full on-device configuration (stations, line filters, polling interval, and Wi-Fi) directly on the hardware. No external web portal needed.",
+  "category": "hardware",
+  "visibility": "public",
+  "interactiveStage": false,
+  "priority": 88,
+  "homepageUrl": "",
+  "tags": [
+    "Kode.dot",
+    "On-Device UI",
+    "Firmware"
+  ],
+  "highlights": [
+    "Migrating from external web portal to standalone on-device management on Kode.dot",
+    "Configure stations, line filters, and refresh rates directly in local flash"
+  ],
+  "preview": {
+    "type": "widget",
+    "widgetId": "departure-monitor",
+    "label": "Try Kode.dot UI"
+  }
+}
