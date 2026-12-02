@@ -8,7 +8,7 @@
   "interactiveStage": false,
   "priority": 88,
   "homepageUrl": "",
-  "tags": ["ESP32", "On-Device UI", "Firmware"],
+  "tags": ["ESP32", "Firmware"],
   "highlights": [
     "Standalone hardware display with full on-device management",
     "Configure stations, line filters, and refresh rates directly in local flash"
